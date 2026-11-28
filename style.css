@@ -1,0 +1,21 @@
+/* Made in discord.gg/codeshare · astra-dev.com.tr */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #111827; color: #e5e7eb;
+       min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; }
+h1 { margin-bottom: 1rem; }
+button { background: #6366f1; color: #fff; border: 0; border-radius: 6px; padding: .5rem 1rem;
+         font-size: 1rem; cursor: pointer; }
+button:hover { background: #4f46e5; }
+footer { margin-top: auto; padding-top: 2rem; font-size: .8rem; color: #6b7280; }
+
+.bpm { font-size: 4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bpm small { font-size: 1.2rem; color: #9ca3af; }
+#bpm { width: min(420px, 90vw); margin: 1rem 0; }
+.bar { display: flex; gap: .6rem; align-items: center; margin-bottom: 1.5rem; }
+select { padding: .4rem; border-radius: 6px; background: #1f2937; color: #e5e7eb; border: 1px solid #374151; }
+.lights { display: flex; gap: .75rem; }
+.light { width: 28px; height: 28px; border-radius: 50%; background: #1f2937; transition: background .05s; }
+.light.accent { border: 2px solid #6366f1; }
+.light.on { background: #22c55e; }
+.light.accent.on { background: #6366f1; }
+.hint { margin-top: 1.5rem; color: #6b7280; font-size: .9rem; }

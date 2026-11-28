@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Made in discord.gg/codeshare · astra-dev.com.tr -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metronome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Metronome</h1>
+  <div class="bpm"><span id="bpmVal">120</span> <small>BPM</small></div>
+  <input id="bpm" type="range" min="30" max="300" value="120">
+  <div class="bar">
+    <button id="minus">−</button>
+    <button id="toggle">Start</button>
+    <button id="plus">+</button>
+    <button id="tap">Tap</button>
+    <select id="sig">
+      <option value="2">2/4</option><option value="3">3/4</option>
+      <option value="4" selected>4/4</option><option value="5">5/4</option>
+      <option value="6">6/8</option><option value="7">7/8</option>
+    </select>
+  </div>
+  <div id="lights" class="lights"></div>
+  <p class="hint">Space: start/stop · ↑/↓: ±1 BPM · T: tap</p>
+  <footer>Made in discord.gg/codeshare · astra-dev.com.tr</footer>
+  <script src="app.js"></script>
+</body>
+</html>
